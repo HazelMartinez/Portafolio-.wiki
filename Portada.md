@@ -1,5 +1,3 @@
-Portada 
-
 Área Académica Ingeniería en Computadores
 
 Curso:
