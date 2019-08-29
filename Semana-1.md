@@ -2,7 +2,7 @@
 Se hablo del programa del curso, el profesor explicó algunos detalles sobre las evaluaciones y los objetivos. 
 Se hizo un juego donde se realizaron 4 grupos y cada grupo escribía 5 palabras, el profesor recogió las palabras. Se dividió el grupo a  la mitad y pasa al frente un representante de cada grupo. Los compañeros del representante le explican la palabra que el profesor estaba enseñando. Así se repasaron conceptos. 
 
-Martes 30 de Agosto del 2019 
+# Martes 30 de Agosto del 2019 
 Se hizo una actividad “La Reja”  donde se dividió el grupo en 3 partes, el profesor asigno una lectura sobre temas de gestión de memoria a cada grupo en 15 minutos debíamos extraer lo que nos parecía importante, cambiarnos de grupo y explicarlo a otros compañeros. Una persona de cada grupo pasaba a explicar sobre un tema en especifico, podía ser: Sin abstracción de memoria, Espacios de dirección o Memoria virtual. 
 
 Sistema Operativo: 
