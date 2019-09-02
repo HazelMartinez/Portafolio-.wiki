@@ -32,7 +32,7 @@ Intercambio: Hay un costo debido a que hay un remplazo.
 Re-ubicación estática: Se tomaba la dirección base y se la sumo a la dirección que quiero. 
 
 Sin Abstracción de memoria: AL estar el sistema operativo en la RAM podía colapsar. 
-
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/1.png)
  
 Espacios de dirección
 Cuando se tienen varios programas al mismo tiempo. Se asignaba una base y un final a los espacios de memoria del programa.  
@@ -52,20 +52,7 @@ Page Fault: Referencia a una dirección de memoria que no se encuentra cargada. 
 
 No importa tener una estructura elegante si se desperdicia la memoria. 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/2.png)
 
 Tarea Moral: Investigar sobre Heap y Stack 
 Stack:
@@ -83,18 +70,5 @@ Es una estructura dinámica de datos utilizada para almacenar datos en ejecució
 
 Como esta estructura de datos no sigue ninguna metodología, es un poco complicado mantener el control de los bloques de memoria reservados puesto que se pueden ocupar y liberar espacios en cualquier momento.
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/3.png)
 
