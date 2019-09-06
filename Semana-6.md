@@ -1,7 +1,9 @@
-27/08/2019
-Actividad para recordar que vimos la clase anterior. Pasaron 2 compañeros adelante e iban preguntando que temas se enseñaron. 
+### 27/08/2019
 
-¿Que es tiempo? Instrucciones por unidad de tiempo. 
+### Actividad para recordar que vimos la clase anterior. Pasaron 2 compañeros adelante e iban preguntando que temas se enseñaron. 
+
+## ¿Que es tiempo?
+ Instrucciones por unidad de tiempo. 
 Medido en hertz o en gigahertz.
 
 CPU Perifericamente
