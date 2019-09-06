@@ -1,90 +1,39 @@
-Martes 13 Agosto
-¿Cúal es el objetivo de especificar un tipo de puntero?
+# Martes 13 Agosto
+
+## ¿Cúal es el objetivo de especificar un tipo de puntero?
+
 *Para chequeo de errores
 *Para saber cuantos bytes tengo que leer
 
-    • Utilizamos un puntero para gestionar variables que están en el heap o en el stack. 
-    • Para asiganar un valor se usa el operador &
-    • Para obtener el valor del puntero se usa *
 
-¿Cuál es el valor por defecto de un puntero?
-Bad Value    *random address.
-
-Importante: Siempre inicializar punteros.
-Null es igual a cero. Pero referenciar un puntero a Null causa un runtime error.
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/Captura%20de%20pantalla%20de%202019-09-06%2012-32-51.png)
 
 
 
 
-The * Operator
-*Me da el valor de la variable.
-*Va a la izquierda.
-*Operador de-referencia a un puntero.
-*NO dereferenciar un puntero a Nulo.
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/the%20%26.png)
 
 
-//Se realiza este ejercicio en parejas
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/Captura%20de%20pantalla%20de%202019-09-06%2012-36-59.png)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Compartir Punteros
+## Compartir Punteros
 
 Tener más de un puntero apuntando a la misma data. 
 
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/9%20Ejemplo1%20compartirPunteros.png)
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/12EJemplo2CompartirPunteros.png)
 
 NOTA: Si se cambia el valor de data (data=256).Cambiará para los demás punteros. 
 
 Shallow Copy: Hacer una copia de la referencia, no de la data.
 
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/11%20ShallowCopy.png)
 
+Deep Copy: 
+Copia de la data
 
-
-
-Deep Copy: Copia de la data
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/8.2%20EjemploDeepCOpy.png)
 
 Instrucciones del Deep Copy:
 	memcpy
@@ -92,4 +41,4 @@ Instrucciones del Deep Copy:
 
 NOTA: Esto lleva un poco más de trabajo en caso de ser un array.
 
-
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/10%20EjemploDeepCopy.png)
