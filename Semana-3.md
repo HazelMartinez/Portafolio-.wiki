@@ -95,7 +95,7 @@ Un puntero en C es un tipo de dato especial:
 
 - char*
 
-- <struct>*
+- < struct >*
 
 - void*
 
