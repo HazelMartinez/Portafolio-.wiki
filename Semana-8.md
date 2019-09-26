@@ -105,6 +105,17 @@ atributos
 operación(nombre descriptivo)
 Diagramas tienen que tener multiplicidad muchas reservaciones.
 
+**Reflexivo**
+Muchos empleados están relacionados a un empleado. 
+
+**Agregación** Composicion debil.
+**Composición** Composicion fuerte.
+
+# Diagrama de componentes
+## Diagrama de modulos del sistema y establece una relación a cada modulo. 
+
+# Diagrama de secuencia
+## Familializar el comportamiento dinamico del sistema. Veo el flujo de comunicación. 
 
 
 
