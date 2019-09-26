@@ -117,6 +117,7 @@ Ej.
 -Sentirse mejor hackeando codificando. 
 **Complejidad ineccesaria** : Contiene elementos que no son necesarios. 
 **Repetición ineccesaria** : Montón de código que se puede centralizar en un solo lugar. 
+****
  
  
 
