@@ -165,3 +165,91 @@ se basa en proponer un espacio de direcciones posibles mucho más grande que el 
 
 Colocar más de un registro en una dirección:  
 este concepto se basa en "buckets" o cubetas de datos en cada dirección, ahí se colocan algunos (casi todos) los registros que colisionan de manera que al hacer una búsqueda debemos recuperar la cubeta entera y ahi buscar por el registro deseado.
+
+
+***
+29/08/19
+
+***
+## Algoritmo Pathfinding
+
+*Encuentra la ruta más corta entre dos puntos.
+
+*Usado para resolver laberintos
+
+*Es basando en dijkdtra algoritmo(calcular la ruta más corta de un nodo a cualquiera de los demás).
+
+*Implementado para ejecutarse sobre una matriz Pathfinding
+
+La forma más simple de aplicar Pathfinding es que no hayan obstaculos. 
+
+## Random Bouncing
+
+*La más simple con obstaculos.
+*No es recomendable porque utiliza soluciones random. 
+
+## Object Traicing
+*Ir al objetivo y tratar de bordear la pared.
+
+## Breath-Fisrt Search
+
+El problema tiene una celda inicial y una celda objetivo.
+*Es ineficiente
+*Si hay un camino a la meta la va a encontrar. 
+*Permite movimiento horizontal y vertical. 
+
+## Distance-First Search
+Dice que hay una diferencia entre horizontal, vertical y la diagonal. 
+
+BFS es distinto a DFS
+
+## Pathfinding Euristico 
+//Euristico = no necesariamente con la misma entrada obtiene la misma salida. 
+
+*Basado en la distancia más corta para el objetivo. 
+
+*El algoritmo va a hacer una mejor decisión, va a procesar pocas celdas, va a tomar menos tiempo para realizar el calculo y usted va a tener una ruta más inteligente. 
+
+*Este algoritmo puede no encontrar la ruta más optima (Es voraz, podría no encontrarla).
+
+## Pathfinding A*
+
+*Preciso
+*Rapido
+*Configurable de acuerdo al tipo y juego a aplicar.
+*Es de los más usados en programación. 
+*Las celdas tienen un estado de si ya pase o no por ahí. 
+¿Como funciona?
+1) Agrega el punto donde inicia a una lista de puntos abiertos.
+2) Ese punto se agrega como el padre y pasa a la open lista, también se agregan los adyacentes. 
+3) Quito el padre de la openList y lo paso a una closed List. Luego escojo otro de la open List. 
+
+### Costo asociado a una celda
+
+F es el costo total
+G es el costo de moverme desde el punto inicial a cualquier otro punto de la matriz. 
+H el resto de la ruta, el costo de una posicion cualquiera al objetivo. Costo de cualquier celda de la matriz al punto donde quiero llegar. 
+
+Elegir la celda que tenga el menor valor de F. 
+Los adyacentes pasados siguen estando en una closed list. 
+Puede que no sea parte de la ruta. Solo dice que ya se analizó. 
+
+Se le asigna un valor más grande a la diagonal para que no se mueva en diagonal, sino solo en horizontal y vertical. 
+
+### Como calcular H
+La distancia de Euclides 
+dx = distancia Objetivo X - distancia Actual X
+dy = distancia Objetivo Y - distancia Actual Y
+h = sqrt((dx*dx=+(dy*dy)
+
+### Manhatan 
+dx = abs(targetX - currentX)
+dy = abs(targetY - currentY)
+h = dx + dy
+
+Valor
+Vertical y horizontal = 10
+Moviemiento diagonal = 14
+
+G Valor 
+Moviemiento H y V 10 y 14
