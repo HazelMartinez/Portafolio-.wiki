@@ -118,6 +118,35 @@ Muchos empleados están relacionados a un empleado.
 ## Familializar el comportamiento dinamico del sistema. Veo el flujo de comunicación. 
 
 
+***
+
+***
+# Patrón de diseño
+
+Estructura que puedo reutilizar, hay que re-adecuarlo.
+Regularidad discernible en el mundo. 
+Los diseñadores utilizan lo que ya existe.
+Reutilizan soluciones.
+
+Cada problema es único pero el patrón da una forma de resolver el problema. 
+
+*Solución general reutulizable para un problema común en un contexto especifico. 
+*Contiene la descripción de las comunicaciones que permiten dar solución a un problema. 
+
+Es una buena práctica una solución algo conocido a nivel mundial. 
+
+Cada patrón tiene un nombre, un problema, solución y consecuencias. 
+
+Nombre: Es corto que describe el patrón en una o dos palabras. 
+Consecuencias: Cualquier patrón tiene costos y beneficios. 
+
+Se clasifican en propósito y alcance.
+
+
+
+
+
+
 
 
 
