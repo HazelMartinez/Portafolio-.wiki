@@ -100,10 +100,26 @@ A veces la línea entre ellas puede ser borrosa.
 ### Pruebas unitarias son las pruebas de caja blanca. 
 
 ## Unit test
-una pieza de código que asegura que sirven bien. 
+Una pieza de código que asegura que sirven bien. 
 Si la prueba unitaria falla. Debe revisar. 
 
-Una buena prueba unitaria debe ser automatizada y repetible. 
+Una buena prueba unitaria debe ser automatizada y repetible. Debe ser fácil de implementar y ejecutar fácil como darle clic a un botón. 
+
+Unit collection de frameworks podría ser cppUnit.
+
+## Mantenibilidad
+Software apesta. Hay olores que muestra que se desgasta el software. 
+Ej.
+**Rigidez** : Dificultad que tiene un software para implementar cambios. 
+**Fragilidad** : Tiende a dañarse con solo un cambio. 
+**Inmovilidad** : Parte de un sistema podría ser reutilizado pero puede ser riesgoso y complicado. 
+**Viscosidad** : Hacer las cosas correctas es más dificil.
+-Sentirse mejor hackeando codificando. 
+**Complejidad ineccesaria** : Contiene elementos que no son necesarios. 
+**Repetición ineccesaria** : Montón de código que se puede centralizar en un solo lugar. 
+ 
+ 
+
 
 
 
