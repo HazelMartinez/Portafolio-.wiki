@@ -1,4 +1,4 @@
-# **UML, PATRONES Y CALIDAD DE SOFTWARE**
+### # **UML, PATRONES Y CALIDAD DE SOFTWARE**
 
 EL profesor da dos ejemplos para representar el concepto de empírico y profesional
 Representación de una casa como empírico
@@ -143,11 +143,73 @@ Consecuencias: Cualquier patrón tiene costos y beneficios.
 
 Se clasifican en propósito y alcance.
 
+### Builder: Separa la construcción y dividirlo en representaciones. Construyo partes de un producto por separado. 
+Debe permitir diferentes representaciones del construido.
+Consecuencias: Permite variar la representación interna del producto. 
+
+## Patrones estructurales:
+Como las clases y los objetos se componen para proveer nuevas funcionalidades.
+
+### Facade: Provee una interfaz unificada para un conjunto de interfaces. 
+
+Sistema complejo solucionado
+*Vista simple
+*Mucha dependencia
+*Desacoplar el sistema de los clientes
+Desacoplamos a los clientes del sistema
+
+### Adapter
+Permite lograr que dos objetos trabajen en conjunto. 
+Aplica cuando se tienen clases que no trabajan juntos.
+
+## Comportamiento
+### Observer 
+Define una dependencia de uno a muchos
+Aplica cuando una abstracción tiene 2 elementos. 
+El uno no sabe cuantos los apuntan. 
+Muchos dependen de 1. 
+Los otros no saben cuantos hay. 
+Usos: Permite comunicación masiva.
+
+### Cadena Responsabilidad
+Existen varios destinarios. 
+Cualquiera puede atender una solicitud
+Puede ser que no se entienda. 
+Ej: Call Center, una llamada exclusiva de ventas. 
+
+Consecuencias
+*Reduce el acoplamiento, porque otros objetos contestan la situación. 
+*Distribuye responsabilidades. 
+*Existe una posibilidad de que no sea atendida.
+
+## ¿Como seleccionar un patrón de diseño?
+¿Que queremos resolver? 
+¿Hay acoplamiento o no?
+¿Que cosas pueden cambiar? Para no tener que cambiar el diseño una vez elaborado el proyecto.
+ 
+## Calidad en el software
+Calidad en el proceso.
+Calidad en el producto.
+
+QA, QC, Testing
+
+## QA: 
+**Aseguramiento de la calidad**
+Asegurar que el proceso de desarrollo o de mantenimiento es adecuado y con objetivo de garantizar que se cumplan los objetivos del producto. 
+Aplicar calidad (Auditoria)
 
 
+## QC: 
+**Control de calidad**
+Evaluar el producto que se está desarrollando, 
 
+## Testing
+Actividades para el control de calidad. 
+Evaluar si el producto se esta elaborando en el proceso. 
+Ejecuto pruebas para encontrar defectos. 
 
-
+El problema de no hacer pruebas es que mi producto se ve afectado. 
+QA y QC son esenciales para encontrar calidad en el software. 
 
 
 
