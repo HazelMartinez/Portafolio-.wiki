@@ -131,6 +131,7 @@ Reutilizan soluciones.
 Cada problema es único pero el patrón da una forma de resolver el problema. 
 
 *Solución general reutulizable para un problema común en un contexto especifico. 
+
 *Contiene la descripción de las comunicaciones que permiten dar solución a un problema. 
 
 Es una buena práctica una solución algo conocido a nivel mundial. 
