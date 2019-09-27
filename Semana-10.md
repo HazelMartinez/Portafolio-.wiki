@@ -1,4 +1,40 @@
+***
+24/09/2019
+***
+## Diseño
 
+-> Un plan o dibujo producido para mostrar las funciones de un objeto antes de usar.
+
+-> **Algunas técnicas comunes**
+-> Backtracking.
+-> Divide y venceras.
+-> Algortimos geneticos.
+-> Algortimos probabilisticos. 
+-> Algoritmos voraces.
+
+->Dividir en subproblemas.
+
+->Resolver subproblemas.
+
+->Combinamos para dar una solución al problema original. 
+
+Cuando un subproblema es muy pequeño y no se puede dividir más se vuelve recursivo.
+
+Debe existir la posibilidad de aplicar recursividad.
+
+Ej. Busqueda binaria. 
+    Merge sort -> Se divide hasta tener los casos base.
+
+Otra Técnica
+Forma metodica de probar varias soluciones
+*Utilizado en prolog.
+*Se pueden ver las posibles soluciones como un árbol.
+*Tengo un problema y el espacio de problema está compuesto de nodos y acciones.
+*Si un nodo no es parte de la solucion me devuelvo.
+
+Ej. Algortimo de las 8 reinas.
+
+_Se realizan dinamicas de actuacion para representar Merge sort y divide y venceras_
 
 
 ***
