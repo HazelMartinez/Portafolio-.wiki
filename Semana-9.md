@@ -1,4 +1,4 @@
-
+17/09/2019
 ***
 
 # Calidad en el software
@@ -111,17 +111,128 @@ Unit collection de frameworks podría ser cppUnit.
 Software apesta. Hay olores que muestra que se desgasta el software. 
 Ej.
 **Rigidez** : Dificultad que tiene un software para implementar cambios. 
+
 **Fragilidad** : Tiende a dañarse con solo un cambio. 
-**Inmovilidad** : Parte de un sistema podría ser reutilizado pero puede ser riesgoso y complicado. 
+
+**Inmovilidad** : Parte de un sistema podría ser reutilizado pero puede ser riesgoso y complicado.
+ 
 **Viscosidad** : Hacer las cosas correctas es más dificil.
+
 -Sentirse mejor hackeando codificando. 
+
 **Complejidad ineccesaria** : Contiene elementos que no son necesarios. 
+
 **Repetición ineccesaria** : Montón de código que se puede centralizar en un solo lugar. 
-****
- 
- 
+
+**Opacidad**: El código es dificil de entender y no expresa su intención real.
+
+¿Cómo evitar que nuestro diseño huela?
+Hay principios y bases para hacerlo.
 
 
 
+***
+19/09/2019
+***
+# Técnicas de diseño de algoritmos
+En los años 50's y 60´s los cinetificos estudian como los algoritmos geneticos se asocian con la ingeniería.
+
+Son algoritmos de búsqueda heuristicos y adptativos.
+Heuristicos : Tienen resultados distintos aún con las mismas entradas.
+Ej: Selección natural, ordenamiento genetico, mutaciones. 
+Utiliza el factor de las busquedas random para optimizar problemas.
+OJO no es completamente random, mezcla el factor random mas el analisis de generacion historica. El algoritmo simula el proceso de selección natural. Usa herencia, selección, mutación.
+
+¿Que necesito? 
+Encontrar una **representación genetica** para el dominio de selección. 
+Evaluar el dominio de la soluciones para encontrar la solucion.
+
+_Función Fitness_: De cual de todos son verdaderas soluciones. (solo algunas serviran).
+
+**Conceptos**:
+Células contienen -> cromosomas -> conjunto -> de ADN -> Genotipo:Colecciones de genes ->Reproducción: Combinación de genes de los padres.
+
+Mutación : Errores durante la reproducción. 
+
+Fitness: Que tanto puede reproducirse antes de morir. Los más aptos son los que se reproducen. 
+
+¿Como funciona? Inicia con una población random.
+
+-Creamos individuos sin necesidad de combinar otros. 
+-A cada genereación hay que calcular el fitness.
+-Muchos individuos son seleccionados por la población. 
+        De cada generación selecciona mejores individuos. 
+-Los individuos seleccionados los reproduzco y obtengo nuevos individuos. 
+
+¿Cuando termina?
+1. Le doy un limite.
+2. Ejecutar un algoritmo genetico y no hay cambio en la sotras iteracciones. 
+3. Correr el algoritmo infinitamente hasta encontrar un individuo con ciertas características que son solicitadas.
+
+En un algoritmo genetico puede que no se encuentre una solución. 
+
+**Más definiciones**
+
+-Individuo : Una posible solución.
+-Población : Un grupo de individuos (dentro de una población tengo generaciones).
+-Espacio de busqueda: Posibles soluciones que puedo evaluar.
+-Chromosoma : El identificador de un individuo.
+-Rasgo: Aspecto asociado a un individuo. 
+-Genoma: Colección de cromosomas de un individuo. 
+
+## Representación de soluciones
+
+-> Arreglos de bits.
+
+-> Representaciones de tamaño fijo.
+
+-> Se puede representar la solución a un problema como un arreglo de 16 bits.
+
+## Algoritmo de la mochila
+
+### Vectores de Bit
+-> Se pueden representar como banderas (valores booleanos).
+
+-> No se desperdicia espacio.
+
+-> En algunos lenguajes no existe el bit entonces se utiliza bytes.
+
+-> Eficiencia de recursos.
+
+-> Salvar espacio para enviar datos.
+
+-> Se usa para encriptación o presión.
+
+
+## Función fitness
+
+-Medir la calidad de todas las posibles soluciones.
+
+-Medir cuales soluciones tienen la posibilidad de sobrevivir o reproducirse.
+
+La población inicial se genera totalmente Random
+
+-> Población aumenta si no se eliminan individuos.
+
+-> Se pueden definir sectores donde intentaré seguir soluciones.
+
+-> Puede ser pesado por que depende de cuanta memoria se esté utilizando. 
+
+-> Se selecciona parte de esa generación.
+
+***
+## Reproducción
+
+-> Mediante el cruce, la mutación, selección.
+
+-> Se selecciona un par de padres (tomando en cuenta el fitness).
+
+->**Calcular la mutación (probabilidad baja)**
+
+-> **inversión (todavía más baja)**
+
+-> Mutación seleccionar un bit random y le agregamos un 1. Determinar si aun indivudo en especifico le aplico mutación.  Determinar cuantos individuos fijos le voy a aplicar mutación. 
+
+-> Inversión: Seleccionar una cadena de bits y aplicarles complemento. 
 
 
