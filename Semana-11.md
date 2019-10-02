@@ -1,0 +1,51 @@
+***
+01/10/19
+***
+Jugamos papa caliente
+
+# **Estructuras de almacenamiento externo**
+Se clasifican en primarios y secundarios. 
+Tambien en dispositivos perifericos
+
+Almacenamiento secundario: Disco Duro, Dispositivos USB, llaves maya. 
+
+_Diferencia entre almacenamiento primario y almacenamiento secundario_
+
+**Jerarquia de memoria**
+
+_Imagen de jerarquia_
+
+
+Hard Disk Drive (Hard Disk HDD): Unidad d ealmacenamiento no volatil. 
+
+La informaciòn que se esta almacenando es persistente.
+Los diskos duros almacenan informacion en platos rigidos que flotan rapidamente y tienen superficies magneticas.
+Es una unidad sellada que contiene cierta cantidad de platos acomodados como si fueran una pila. Tienen cabezas de lecturas electromagneticas que permiten la lectura y la escritura. 
+
+Los discos duros estan asociados al concepto de acceso directo. 
+
+Un dispositivo tenga acceso directo: Se puede acceder a cualquier campo tardando el mismo tiempo. 
+A diferencias de las cintas magentica. 
+
+Los platos son circulares. Son discos metalicos dentro del disco hay varios platos. Tiene un eje fijo, crea diferentes superficies de escritura.Se puede almacenar informaciòn tanto como por arriba como por abajo. 
+
+Se puede leer y escribir en ambas partes del plato. Permite grabar en las superficies pulsos electromagneticos. 
+Cada plato esta dividido en miles de circulos concentricos. 
+Estan almacenados en las pistas. La psita cero es la de afuera. 
+Las pistas almacenan una gran cantidad de informaciòn. 
+Pista cero de la parte de arriba y de abajo.
+Las pistas se dividen en pequeñas unidades llamadas sectores. Cada sector almacena alrededor de 512 bytes.
+Gaps para mantener una estructura de control y correcion de erorres, determinar donde inicia y donde termina otro sector. 
+Estan agrupados en clusters. 
+ 
+Son una interfaz entre las superficies magneticas y los componentes electronicos del disco duro. Convierten bits en pulsos magneticos cuando se quieren almecenar datos. Hacen el proceso reverso. 
+
+https://www.google.com/search?q=division+del+disco+duro&rlz=1C1GCEA_enCR792CR792&source=lnms&tbm=isch&sa=X&ved=0ahUKEwj2z43pqPzkAhVHRa0KHRusDhcQ_AUIEigB&biw=1920&bih=969#imgrc=p6Hm17xXUG-sTM:
+
+Cilindro cero: todas las pistas cero de todos los platos. 
+
+
+
+
+
+
