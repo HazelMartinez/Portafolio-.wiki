@@ -46,6 +46,32 @@ Cilindro cero: todas las pistas cero de todos los platos.
 
 
 
+***
+04/10/19
+***
+*Hacemos quiz 
+*Dibujo del disco
+
+IDE =  Integrated Development Environment incluye ATA y PATA uno es serial y otro paralelo
+
+SCSI significa small computer system interface, conjunto de estandares para conectar un computador con un dispositivo. 
+
+SAS serial ataje version serial del SCSI, se sigue utilizando 
+
+**Arreglos de discos** Trabajo como si estuvieran dentro de un mismo computador. 
+Poder las 16 maquinas a trabajar como una sola. Cada uno me permite la capacidad de almacenamiento. 
+Puedo reducir el tiempo de guardado y de lectura. 
+
+# Arreglos de discos: 
+
+##  Data Striping
+Tecnica para dividir logicamente datos secuenciales como un archivo. 
+Dividir un archivo en varias partes. 
+
+## Mirroring
+Accion de replicar discos duros en espacios fisicos diferentes para garantizar la continuidad de un sistema. 
+
+
 
 
 
