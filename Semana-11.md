@@ -71,6 +71,17 @@ Dividir un archivo en varias partes.
 ## Mirroring
 Accion de replicar discos duros en espacios fisicos diferentes para garantizar la continuidad de un sistema. 
 
+Difernecia 1 toma un archivo y hace un division logica para guardarla en otras  partes, replicar la informacion y tenerla en otro lugar. 
+
+## Bit de Paridad (bit de chequeo)
+Es un bit que se agrega al final de una cadena binaria. Indica si el numero de bits en el string es par o impar. 
+Tecnica sencilla que permite chequeo de errores.
+
+## Bit de paridad par. 
+Coloca un 1 si el numero de 1s es impar
+
+## Bit de paridad impar
+Coloca un 1 si el numero de 1s es par
 
 
 
