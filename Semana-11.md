@@ -78,10 +78,17 @@ Es un bit que se agrega al final de una cadena binaria. Indica si el numero de b
 Tecnica sencilla que permite chequeo de errores.
 
 ## Bit de paridad par. 
-Coloca un 1 si el numero de 1s es impar
 
-## Bit de paridad impar
-Coloca un 1 si el numero de 1s es par
+Coloca un 1 si el numero de 1s es impar.
+
+Coloca un 0 si el numero de 0s es par.
+
+
+## Bit de paridad impar.
+
+Coloca un 1 si el numero de 1s es par.
+
+Coloca un 0 si el numero de 0s es impar.
 
 
 
