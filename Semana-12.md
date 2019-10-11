@@ -36,3 +36,12 @@ Lentas escrituras. Lecturas rapidas.
 Es lenta porque tiene que calcular la paridad. La escritura el calcula la informacion de paridad. 
 
 Distribuye la informacion de paridad entre todos los discos. Seguimos teniendo un disco completo para la informacion de paridad. 
+
+Total de espacio disponible es total de discos - 1 (por paridad) 
+tomo el tamaño del disco con mejor capacidad de almacenamiento. 
+Tomar el disco duro mas pequeño para saber que van a proveer la misma capacidad de almacenamiento. 
+A mas dispositivos su sistema se vuelve mas eficiente. 
+Al ser redundante es capaz de reponerse ante un fallo de un disco. Hay que reconstruir la informacion 
+Mientras el disco no se reponga hay que calcular la informacion para poderla mostrar. 
+
+Tecnica XOR se usa para reconstruir datos y crear paridad. 
