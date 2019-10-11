@@ -45,3 +45,9 @@ Al ser redundante es capaz de reponerse ante un fallo de un disco. Hay que recon
 Mientras el disco no se reponga hay que calcular la informacion para poderla mostrar. 
 
 Tecnica XOR se usa para reconstruir datos y crear paridad. 
+
+
+RAID 6 DOBLE DISTRIBUCION DE PARIDAD
+Tolereancia de fallos
+Bloques de niveles de stripping
+
