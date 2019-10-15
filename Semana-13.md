@@ -15,3 +15,28 @@ Un disco puede contener millones de archivos y cada uno es independiente.
 Yo necesito que sea persistente, que no se vea afectada por otro documento. La informacion se mantenga ahi. 
 La parte que treta con los archivos es el file system.
 Existen varios tipos de sistemas de archivos.  
+->Linux eXT2, Ext3
+->Windows NTFS
+->FAT, FAT32 (DOS, WINDOWS)
+-> CDFS (CD Rom)
+
+Interactuamos con un API para interacturar el sistema de archivos. 
+Requerimientos a considerar:
+->Persistencia: Asegurarnos que los datos esten ahi
+->Velocidad: Velocidad de lectura y escritura para mis archivos
+->Almacenamiento: Gestion 
+->Sharing: Compartir información de mis archivos con algunos otros usuarios. 
+->Protección:Quienes tienen permiso de usarlos
+->Usarlo facilmente
+->Acceso Random, acceder a cualquier parte del disco duro, permite almacenamiento permanente. 
+
+Sector FS block es siempre del mismo tamaño del bloque del disco. 
+
+Particion: Agarrar un disco y partirlo en dos o más.
+
+Volumen: nombre que se le da a la collecion de bloques
+
+Super bloque: Donde el file sistem almacena información critica (tamaño, nombre).
+
+Archivos es un mecanismo de abstracción que probee la forma de almacenar información en el disco de manera que pueda leerla cuando sea necesario. La abstraccion me permite ocultar detalles de como y donde esta la información almacenada. 
+
