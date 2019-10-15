@@ -40,3 +40,11 @@ Super bloque: Donde el file sistem almacena información critica (tamaño, nombr
 
 Archivos es un mecanismo de abstracción que probee la forma de almacenar información en el disco de manera que pueda leerla cuando sea necesario. La abstraccion me permite ocultar detalles de como y donde esta la información almacenada. 
 
+Permite ocultar al cliente los detalles de la implementación.
+
+## Estructurar un archivo
+
+Fin de secuencia.
+Bit de secuencia.
+Records de tamaño fijo.
+Arbol de record.
