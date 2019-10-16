@@ -111,7 +111,7 @@ En los I nodos tenemos 15 punteros
 14 indirecto a data bloques    
 15 triple indirectos a data blocks
 
-
+En el esquema el I nodo debe estar cuando el archivo esta abierto. 
 
 
 
