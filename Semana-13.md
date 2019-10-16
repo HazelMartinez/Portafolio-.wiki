@@ -91,3 +91,8 @@ Sistemas de archivos almacenados en el disco.
 Sector 0 del disko es el llamado el Master Boot Record (MBR) almacenar la parte del booteo de la maquina- 
 Al final del MBR se encuentra la tabla de particiones. 
 Nos dice cuales partes tienen particiones. 
+https://www.google.com/search?rlz=1C1GCEA_enCR792CR792&biw=1920&bih=969&tbm=isch&sa=1&ei=Q2GmXZm2I-nA0PEPkNGjsAI&q=Layout+entire+disk&oq=Layout+entire+disk&gs_l=img.3...13796.20561..20914...5.0..0.105.1851.14j5......0....1..gws-wiz-img.......0i8i30j0j0i10.k4FswYdmQDE&ved=0ahUKEwjZ44WNwJ_lAhVpIDQIHZDoCCYQ4dUDCAc&uact=5#imgrc=9f-yJMcim9MaKM:
+
+
+El MBR tiene informacion de cada partición.
+Cada particion tiene un bloque de booteo. Si la particion no tiene informacion de bloqueo el dice que no tiene. 
