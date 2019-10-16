@@ -58,4 +58,12 @@ Ejemplo:unix
 ### Records de tamaño fijo 
 Se representan por un conjunto de bloques y cada uno tiene una estructura interna. 
 Usa mainframes/midrange sistemas de operación.
-### 
+### Arbol de records
+No tienen necesariamente el mismo tamaño. Contienen una llave en especifica. 
+
+
+## Tipos de archivos
+### Archivos regulares
+Contienen informacion de archivos
+### Directorios: Mantienen la estructura del file sistem
+### Archivos de caracteres especiales. Archivos que se usan para input/ output. 
