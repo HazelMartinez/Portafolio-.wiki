@@ -67,3 +67,8 @@ No tienen necesariamente el mismo tamaño. Contienen una llave en especifica.
 Contienen informacion de archivos
 ### Directorios: Mantienen la estructura del file sistem
 ### Archivos de caracteres especiales. Archivos que se usan para input/ output. 
+### Archivos binarios: Archivos de programas ejecutables. 
+
+Existen dos formas de acceder a la informacion de los archivos: Acceso secuencial. 
+No se podian leer en orden. Esta asociado a la secuencia de bits. 
+Se debia utilizar acceso secuencial. 
