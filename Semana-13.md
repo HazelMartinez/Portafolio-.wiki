@@ -100,3 +100,6 @@ Tiene parametros del file system, como cuantos bloques tiene. El I-nodo alamcena
 ### Contiguos Allocation: Todos los bloques del archivo estan fisicamente uno a la par del otro. 
 El principal problema es la desfragmentacion para generar bloques mas grandes para alamcenar el archivo. Esto aplica que tengo que desfragmentar el disco. 
 ### Asignacion mediante listas enlazadas. Cada archivo como un archivo de listas enlazadas de la lista de discos. 
+Tengo que recorer la lista para poder llegar al bloque deseado
+### I nodes (nodos indexados) 
+Asociado a cada archivo con una estrustura de datos que contiene un conjunto de listas con atributos, y los direcciones de los discos.
