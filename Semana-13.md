@@ -90,3 +90,4 @@ La idea es tener una estructura que me permita encontrar de forma facil la infor
 Sistemas de archivos almacenados en el disco. 
 Sector 0 del disko es el llamado el Master Boot Record (MBR) almacenar la parte del booteo de la maquina- 
 Al final del MBR se encuentra la tabla de particiones. 
+Nos dice cuales partes tienen particiones. 
