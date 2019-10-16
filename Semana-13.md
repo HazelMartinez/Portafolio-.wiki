@@ -72,3 +72,6 @@ Contienen informacion de archivos
 Existen dos formas de acceder a la informacion de los archivos: Acceso secuencial. 
 No se podian leer en orden. Esta asociado a la secuencia de bits. 
 Se debia utilizar acceso secuencial. 
+
+### Acceso secuencial
+### Acceso Random
