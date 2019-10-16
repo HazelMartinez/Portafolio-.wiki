@@ -79,3 +79,14 @@ Se debia utilizar acceso secuencial.
 
 # File Metadata
 Tienen atributos que nos permiten ver los manejos del archivo. 
+
+### Directorios 
+Archivos especiales mantenidos en track files
+La idea es tener una estructura que me permita encontrar de forma facil la informacion de mi archivo. Un sistema directorio jerarquico nos permite tener tantos directorios como necesitemos. 
+
+
+## Layotu 
+
+Sistemas de archivos almacenados en el disco. 
+Sector 0 del disko es el llamado el Master Boot Record (MBR) almacenar la parte del booteo de la maquina- 
+Al final del MBR se encuentra la tabla de particiones. 
