@@ -48,3 +48,14 @@ Fin de secuencia.
 Bit de secuencia.
 Records de tamaño fijo.
 Arbol de record.
+
+### Bit de secuencia
+Cualquier significado tiene que estar establecido a nivel de usuario.
+A el no le importa lo que esta en el archivo.El solo ve bits. El sistema operativo no interfiere para hacer el trabajo. Este tipo de archivos son archivos planos. 
+
+Ejemplo:unix
+
+### Records de tamaño fijo 
+Se representan por un conjunto de bloques y cada uno tiene una estructura interna. 
+Usa mainframes/midrange sistemas de operación.
+### 
