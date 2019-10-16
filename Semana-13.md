@@ -113,7 +113,7 @@ En los I nodos tenemos 15 punteros
 
 En el esquema el I nodo debe estar cuando el archivo esta abierto. 
 
-
+Word tiene el archivo cargado, y de ahi tiene algunas paginas precargadas. Entonces va cargando conrespecto se baje
 
 
 
