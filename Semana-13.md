@@ -96,3 +96,5 @@ https://www.google.com/search?rlz=1C1GCEA_enCR792CR792&biw=1920&bih=969&tbm=isch
 
 El MBR tiene informacion de cada partición.
 Cada particion tiene un bloque de booteo. Si la particion no tiene informacion de bloqueo el dice que no tiene. 
+Tiene parametros del file system, como cuantos bloques tiene. El I-nodo alamcena la metadata de cada archivo. ¿Como hago para saber cuales bloques le pertenecen al archivo? Asignación continua. Los archivos estan uno a la par del otro. Todo se maneja como un arreglo. 
+### Contiguos Allocation: Todos los bloques del archivo estan fisicamente uno a la par del otro. 
