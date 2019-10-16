@@ -75,3 +75,7 @@ Se debia utilizar acceso secuencial.
 
 ### Acceso secuencial
 ### Acceso Random
+
+
+# File Metadata
+Tienen atributos que nos permiten ver los manejos del archivo. 
