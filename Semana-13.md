@@ -103,3 +103,19 @@ El principal problema es la desfragmentacion para generar bloques mas grandes pa
 Tengo que recorer la lista para poder llegar al bloque deseado
 ### I nodes (nodos indexados) 
 Asociado a cada archivo con una estrustura de datos que contiene un conjunto de listas con atributos, y los direcciones de los discos.
+
+
+En los I nodos tenemos 15 punteros
+12 punteros a los bloques de datos.
+13 a bloques indirectos.
+14 indirecto a data bloques    
+15 triple indirectos a data blocks
+
+
+
+
+
+
+
+
+
