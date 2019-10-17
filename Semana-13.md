@@ -107,16 +107,18 @@ Asociado a cada archivo con una estructura de datos que contiene un conjunto de 
 
 En los I nodos tenemos 15 punteros
 12 punteros a los bloques de datos. Esto hace una estrategia eficiente para pequeños archivos.
-13 a bloques indirectos.   ?Disminuye el numero de bloques que podemos usar?
+13 a bloques indirectos.   Disminuye el numero de bloques que podemos usar, pierdo un bloque en referenciar a unos cuantos, bloques asociados al bloque principal, tengo la informacion dividida. 
 14 indirecto a data bloques    
-15 triple indirectos a data blocks
+15 triple indirectos a data blocks 
 
 En el esquema el I nodo debe estar cuando el archivo esta abierto. 
 
 Word tiene el archivo cargado, y de ahi tiene algunas paginas precargadas. Entonces va cargando conrespecto se baje
 
-I nodes conocido como fomato extendido, tiene un tamanio fijo y contiene la metadata del archivo. Funciona como el pegamento que une los bloques de datos en el orden correcto 
+I nodes conocido como fomato extendido, tiene un tamanio fijo y contiene la metadata del archivo. Funciona como el pegamento que une los bloques de datos en el orden correcto. 
+Es como tener una estructura indexada. voy teninedo partes del archivo 
 
+***
 
 
 
