@@ -119,6 +119,16 @@ I nodes conocido como fomato extendido, tiene un tamanio fijo y contiene la meta
 Es como tener una estructura indexada. voy teninedo partes del archivo 
 
 ***
+Algoritmo de compresion
+Introduccion
 
+Tasas de compresion de bits
+Reduciomos la cantidad de bits. Reduce la cantidad de bits identificando y eliminando datos redundantes pero no se pierde compresion. Puedo descomprimir la informacion y obtener la info original 
 
+*Compresion con perdida
+Es una compresion donde la informacion original se pierde. esto significa que no pueden ser regenerados. 
+
+*Compresion sin perdida
+
+El proceso mediante el cual reducimos el tamaño del archivo se llama compresion por que nos ayuda a disminuir la cantidad de recursos. Cuando hablamos de recurso hablamos de capacidad de compresion.
 
