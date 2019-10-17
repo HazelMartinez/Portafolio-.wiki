@@ -97,12 +97,12 @@ https://www.google.com/search?rlz=1C1GCEA_enCR792CR792&biw=1920&bih=969&tbm=isch
 El MBR tiene informacion de cada partición.
 Cada particion tiene un bloque de booteo. Si la particion no tiene informacion de bloqueo el dice que no tiene. 
 Tiene parametros del file system, como cuantos bloques tiene. El I-nodo alamcena la metadata de cada archivo. ¿Como hago para saber cuales bloques le pertenecen al archivo? Asignación continua. Los archivos estan uno a la par del otro. Todo se maneja como un arreglo. 
-### Contiguos Allocation: Todos los bloques del archivo estan fisicamente uno a la par del otro. 
-El principal problema es la desfragmentacion para generar bloques mas grandes para alamcenar el archivo. Esto aplica que tengo que desfragmentar el disco. 
-### Asignacion mediante listas enlazadas. Cada archivo como un archivo de listas enlazadas de la lista de discos. 
-Tengo que recorer la lista para poder llegar al bloque deseado
+### Contiguos Allocation: Todos los bloques del archivo están físicamente uno a la par del otro. 
+El principal problema es la desfragmentacion para generar bloques mas grandes para almacenar el archivo. Esto aplica que tengo que des-fragmentar el disco. 
+### Asignación mediante listas enlazadas. Cada archivo como un archivo de listas enlazadas de la lista de discos. 
+Tengo que recorrer la lista para poder llegar al bloque deseado
 ### I nodes (nodos indexados) 
-Asociado a cada archivo con una estrustura de datos que contiene un conjunto de listas con atributos, y los direcciones de los discos.
+Asociado a cada archivo con una estructura de datos que contiene un conjunto de listas con atributos, y los direcciones de los discos.
 
 
 En los I nodos tenemos 15 punteros
@@ -115,6 +115,7 @@ En el esquema el I nodo debe estar cuando el archivo esta abierto.
 
 Word tiene el archivo cargado, y de ahi tiene algunas paginas precargadas. Entonces va cargando conrespecto se baje
 
+I nodes conocido como fomato extendido, tiene un tamanio fijo y contiene la metadata del archivo. Funciona como el pegamento que une los bloques de datos
 
 
 
