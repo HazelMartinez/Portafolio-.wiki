@@ -127,6 +127,9 @@ Reduciomos la cantidad de bits. Reduce la cantidad de bits identificando y elimi
 
 *Compresion con perdida
 Es una compresion donde la informacion original se pierde. esto significa que no pueden ser regenerados. 
+Permirten aproximaciones no exactas del contenido original. No se logra la informacion al 100%. Normalmente reducia el nivel de degradaciòn del producto final. 
+Se utilizaba para audio, video e imagenes. Especialmente en streaming media.
+Aunque es perceptible, es estable. 
 
 *Compresion sin perdida
 
