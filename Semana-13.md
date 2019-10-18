@@ -124,7 +124,9 @@ Es como tener una estructura indexada. voy teninedo partes del archivo
 ## Introduccion
 
 Tasas de compresion de bits
-Reduciomos la cantidad de bits. Reduce la cantidad de bits identificando y eliminando datos redundantes pero no se pierde compresion. Puedo descomprimir la informacion y obtener la info original 
+Reduciomos la cantidad de bits. Reduce la cantidad de bits identificando y eliminando datos redundantes pero no se pierde compresion. Puedo descomprimir la informacion y obtener la info original.
+El proceso mediante el cual reducimos el tamaño del archivo se llama compresion por que nos ayuda a disminuir la cantidad de recursos. Cuando hablamos de recurso hablamos de capacidad de compresion.
+
 
 ### Compresion con perdida
 Es una compresion donde la informacion original se pierde. esto significa que no pueden ser regenerados. 
@@ -133,6 +135,22 @@ Se utilizaba para audio, video e imagenes. Especialmente en streaming media.
 Aunque es perceptible, es estable. 
 
 ### Compresion sin perdida
+Permite obtener la informacion mediante lo comprimido
 
-El proceso mediante el cual reducimos el tamaño del archivo se llama compresion por que nos ayuda a disminuir la cantidad de recursos. Cuando hablamos de recurso hablamos de capacidad de compresion.
+### Huffman Code
+Se usa el principio en GZIP, JPEG.
+La idea es asignar algortimos binarios a aquellos simbolos que se presneten lo mas frecuentemente en la data. 
+Codigos o simbolos que aparecen poco se les va a asignar simbolos pero de mayor cantidad de digitos. 
+Construye un arbol binario que es usado para asignar los simbolos. 
+La idea es obtener estadisticas de estos simbolos. 
+Estos simbolos se organizan en una lista de acuerdo a la probabilidad que aparezcan en el documento, esta lista de simbolos es nuestro elemento inicial para construir el arbol de Huffman Code. 
+1. Si la lista contiene un nodo se termina
+Si no 
+2.Seleccione los primeros nodos con la menor probabilidad de que aparezca. 
+3.De juntar los primeros nodos, creo un nodo F. Sumo la cantidad de apariciones de los dos caracteres. Y suma la cantidad. 
+4. Inserto la cantidad que le conresponbde de acuerdo a ellos dos. Asumamos que yo tenia un texto.
+
+Se toman los menores de la lista y los sumo. 
+
+
 
