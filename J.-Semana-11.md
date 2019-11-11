@@ -11,10 +11,14 @@ Almacenamiento secundario: Disco Duro, Dispositivos USB, llaves maya.
 
 _Diferencia entre almacenamiento primario y almacenamiento secundario_
 
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/almacenamiento.jpg)
+
+El almacenamiento primario se refiere al almacenamiento principal de la computadora o memoria principal, que es la memoria de acceso aleatorio o RAM.
+
+El almacenamiento secundario, por otro lado, se refiere a los dispositivos de almacenamiento externos utilizados para almacenar datos a largo plazo.
+
 **Jerarquia de memoria**
-
-_Imagen de jerarquia_
-
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/Jerarquia%20memoria%202.jpg)
 
 Hard Disk Drive (Hard Disk HDD): Unidad d ealmacenamiento no volatil. 
 
@@ -39,8 +43,7 @@ Gaps para mantener una estructura de control y correcion de erorres, determinar 
 Estan agrupados en clusters. 
  
 Son una interfaz entre las superficies magneticas y los componentes electronicos del disco duro. Convierten bits en pulsos magneticos cuando se quieren almecenar datos. Hacen el proceso reverso. 
-
-https://www.google.com/search?q=division+del+disco+duro&rlz=1C1GCEA_enCR792CR792&source=lnms&tbm=isch&sa=X&ved=0ahUKEwj2z43pqPzkAhVHRa0KHRusDhcQ_AUIEigB&biw=1920&bih=969#imgrc=p6Hm17xXUG-sTM:
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/discp.jpg)
 
 Cilindro cero: todas las pistas cero de todos los platos. 
 
