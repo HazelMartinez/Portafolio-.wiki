@@ -52,6 +52,8 @@ Debe existir una substrucutra optima:
 La solucion es dada debudo a la soluciòn de subproblemas. 
 
 **Diferencia a divide y venceras**: 
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/divide%20y%20venceras.jpg)
+
 En programciòn dinamica. Debo resolver el mismo problema varias veces.
 Todos los problemas son distintos en divide y venceras. Tengo un enfoque de arriba hacia abajo
 El resolver un caso base me ayuda a solucionar otros, Programaciòn dinamica. Solucionar un subproblema me ayuda a solucionar otros.
@@ -77,6 +79,8 @@ Podría no encontrar la informacion optima, pero se sacrifica decision por rendi
 Son rapidos pero no precisos, me dan una respuesta cerca d ela mejor. 
 
 ### Algoritmo Dijkstra
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/dijkstra.jpg)
+
 Encontrar la ruta mas corta de un nodo a cualquiera de los otros. 
 Se recorre el algoritmo segun el número de nodos que tengo.
 Debe tener:
@@ -101,26 +105,41 @@ Calcula la correcta solucion con un alto grado de probabilidad.
 El tiempo mas largo de ejecucion da una mayor probabilidad de acertacion 
 
 
-Diferencia de un web aplicacion y un web page.
+## Diferencia de un web aplicacion y un web page.
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/segue-blog-website-vs-web-application-what-is-the-difference.png)
+
 Web page un documento que se puede acceder a traves de un world wide web. Tenemos la pagina en el servidor, el va a el servidor de la pagina y envia la informacion de la pagina. 
 Interpreta el codigo que pasa al servidor para interpretarlo en pantalla. 
 
 Pagina dinamica, secciones dentro de ella que cambian de alguna base de datos. 
 
-Web aplicacion: Software que voy a correr desde el buscador. 
-Esta compuesta de capas
+### Web aplicacion: Software que voy a correr desde el buscador. 
+
+E
+sta compuesta de capas
+
 Presentación 
+
 Negocios
+
 Datos
 
-Componentes necesario:
+
+### Componentes necesario:
+
 Browser
+
 DB Server
-Application server.
+
+### Application server.
 
 Web server embebido. 
+
 Elegir diferentes tecnologias para cada componente. 
+
 La idea es disminuir el trabajo, se utiliza AJAX para mejorar la experiencia de usuario. 
+
 AJAX permite tener secciones paginas en el background.
+
 AngularJS es del lado del cliente.  
 
