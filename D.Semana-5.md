@@ -1,6 +1,7 @@
 ### 22/08/19
 
 # Análisis de algoritmos
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/algoritmo%20banner.png)
 
 Conjunto de instrucciones precisas y finitas que resuelven un problema. 
 
@@ -70,10 +71,13 @@ CU, Memora, Disco.
 *Cualquier recurso de la computadora es bueno para determinar. 
 
 ## Tres métodos:
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/Benchmark-Testing.png)
 
 ### Empírico
 
 *Benchmanck
+
+
 Problema:No es la mejor forma. 
 
 
@@ -89,6 +93,7 @@ Define modelos matemáticos en tiempo y espacio.
 
 
 ## Analizar la complejidad computacional: 
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/analisis.png)
 
 Complejidad en tiempo. 
 
