@@ -4,6 +4,7 @@ Se intercambiaron los laberintos. Y luego una persona de la pareja se cambiaba d
 Se repasan conceptos de POO
 
 ## Tarea Conceptos POO
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/POO.PNG)
 
 ### Clase:
 
@@ -25,6 +26,8 @@ Una clase nueva se crea a partir de una clase existente, heredando todos sus atr
 
 ### Polimorfismo: 
 Cualidad que poseen los objetos para responder de distinto modo al mismo mensaje. 
+
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/oopcar.png)
 
 ### 05/09/19
 Se realiza el quiz # 3, de punteros.
