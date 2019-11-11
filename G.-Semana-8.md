@@ -1,4 +1,4 @@
-### # **UML, PATRONES Y CALIDAD DE SOFTWARE**
+#  **UML, PATRONES Y CALIDAD DE SOFTWARE**
 
 EL profesor da dos ejemplos para representar el concepto de empírico y profesional
 Representación de una casa como empírico
@@ -9,10 +9,12 @@ Plano de una casa como profesional
 *Desarrollo de metodologías
 
 ## **UML**
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/UML.png)
 
 Tiene una estrecha relación con el paradigma orientado a objetos. 
 
 # **Paradigma Orientado a Objetos**
+
 
 Metodos son las operaciones en data. 
 Nos conectamos por medio de mensajes. 
@@ -52,6 +54,8 @@ ejemplo: podemos agregar a la clase animales el perro y el gato.
 ### Composición: Se unen dos clases en uno mismo. 
 
 ### _Acoplamiento y Cohesión_
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/cohesion-acoplamiento.png)
+
 Grado de dependencia entre dos clases de un sistema. Ambas clases están estrechamente acopladas. 
 
 ### Cohesión: Clases a lo interno de un modulo están relacionadas. 
@@ -122,11 +126,13 @@ Muchos empleados están relacionados a un empleado.
 
 ***
 # Patrón de diseño
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/Patron%20dise%C3%B1o.jpg)
 
 Estructura que puedo reutilizar, hay que re-adecuarlo.
 Regularidad discernible en el mundo. 
 Los diseñadores utilizan lo que ya existe.
 Reutilizan soluciones.
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/software-quality-assurance-tsi-cali-colombia.jpg)
 
 Cada problema es único pero el patrón da una forma de resolver el problema. 
 
@@ -188,12 +194,16 @@ Consecuencias
 ¿Que cosas pueden cambiar? Para no tener que cambiar el diseño una vez elaborado el proyecto.
  
 ## Calidad en el software
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/background-software-quality-metrics-1.png)
+
 Calidad en el proceso.
 Calidad en el producto.
 
 QA, QC, Testing
 
 ## QA: 
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/calidad_91.png)
+
 **Aseguramiento de la calidad**
 Asegurar que el proceso de desarrollo o de mantenimiento es adecuado y con objetivo de garantizar que se cumplan los objetivos del producto. 
 Aplicar calidad (Auditoria)
