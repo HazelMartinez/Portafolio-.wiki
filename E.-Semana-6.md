@@ -3,6 +3,7 @@
 ### Actividad para recordar que vimos la clase anterior. Pasaron 2 compañeros adelante e iban preguntando que temas se enseñaron. 
 
 # ¿Que es tiempo?
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/time.jpg)
 
  Instrucciones por unidad de tiempo. 
 Medido en hertz o en gigahertz.
@@ -119,6 +120,7 @@ La función básica es cuando se usa una función identidad.
 
 
 ### Hash(restas recursivas)
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/hashTable.png)
 
 Usar la formula de aritmética modular. 
 
@@ -172,6 +174,7 @@ este concepto se basa en "buckets" o cubetas de datos en cada dirección, ahí s
 
 ***
 ## Algoritmo Pathfinding
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/pathfinding.png)
 
 *Encuentra la ruta más corta entre dos puntos.
 
@@ -192,13 +195,17 @@ La forma más simple de aplicar Pathfinding es que no hayan obstaculos.
 *Ir al objetivo y tratar de bordear la pared.
 
 ## Breath-Fisrt Search
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/bradth.jpeg)
 
 El problema tiene una celda inicial y una celda objetivo.
 *Es ineficiente
 *Si hay un camino a la meta la va a encontrar. 
 *Permite movimiento horizontal y vertical. 
 
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/depth.png)
+
 ## Distance-First Search
+
 Dice que hay una diferencia entre horizontal, vertical y la diagonal. 
 
 BFS es distinto a DFS
@@ -213,6 +220,7 @@ BFS es distinto a DFS
 *Este algoritmo puede no encontrar la ruta más optima (Es voraz, podría no encontrarla).
 
 ## Pathfinding A*
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/Pathfinding-example-computed-path-from-waypoint-C-to-A.png)
 
 *Preciso
 *Rapido
