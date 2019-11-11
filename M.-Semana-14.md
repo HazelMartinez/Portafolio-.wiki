@@ -8,7 +8,7 @@ Tiene dos partes para comprimir
 2. Buffer busqueda
 
 El primer valor conresponde a el valor que tengo que devolverme, el segundo valor cuales copio y el tercer al valor por colocar.
-
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/LZ77.jpg)
 
 LZW
 Compresion sin perdida desarrollada por Terry
@@ -18,3 +18,4 @@ Contiene la mitad del texto a comprimir. Tiene parecido al LZW8 pero mas simplif
 
 Se basa en tres estados 
 Tiene probabilidad de encontrar cadenas de caracteres que se repitan .
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/lzw-algorithm-8-638.jpg)
