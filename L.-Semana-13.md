@@ -2,11 +2,14 @@
 ***
 
 # RAID10
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/raid%200%20%2B%201.png)
 
 Minimo 4 discos
 Excelente redundancia
 
 # File systems
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/file%20system.jpg)
+
 Pero si solo tenemos las operaciones escribir y leer. Donde encontramos la informacion, como sabemos los bloques disponibles.
 
 Por el sistema operativo nos permite una abtracción de procesos, esto nos permite interactuar con el hardware.
@@ -58,6 +61,7 @@ Ejemplo:unix
 ### Records de tamaño fijo 
 Se representan por un conjunto de bloques y cada uno tiene una estructura interna. 
 Usa mainframes/midrange sistemas de operación.
+
 ### Arbol de records
 No tienen necesariamente el mismo tamaño. Contienen una llave en especifica. 
 
@@ -91,7 +95,8 @@ Sistemas de archivos almacenados en el disco.
 Sector 0 del disko es el llamado el Master Boot Record (MBR) almacenar la parte del booteo de la maquina- 
 Al final del MBR se encuentra la tabla de particiones. 
 Nos dice cuales partes tienen particiones. 
-https://www.google.com/search?rlz=1C1GCEA_enCR792CR792&biw=1920&bih=969&tbm=isch&sa=1&ei=Q2GmXZm2I-nA0PEPkNGjsAI&q=Layout+entire+disk&oq=Layout+entire+disk&gs_l=img.3...13796.20561..20914...5.0..0.105.1851.14j5......0....1..gws-wiz-img.......0i8i30j0j0i10.k4FswYdmQDE&ved=0ahUKEwjZ44WNwJ_lAhVpIDQIHZDoCCYQ4dUDCAc&uact=5#imgrc=9f-yJMcim9MaKM:
+
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/layout.png)
 
 
 El MBR tiene informacion de cada partición.
@@ -120,6 +125,7 @@ Es como tener una estructura indexada. voy teninedo partes del archivo
 
 ***
 # Algoritmo de compresion
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/compresion.jpg)
 
 ## Introduccion
 
@@ -138,6 +144,8 @@ Aunque es perceptible, es estable.
 Permite obtener la informacion mediante lo comprimido
 
 ### Huffman Code
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/huffman.png)
+
 Se usa el principio en GZIP, JPEG.
 La idea es asignar algortimos binarios a aquellos simbolos que se presneten lo mas frecuentemente en la data. 
 Codigos o simbolos que aparecen poco se les va a asignar simbolos pero de mayor cantidad de digitos. 
