@@ -6,6 +6,7 @@ Se hizo un juego donde se realizaron 4 grupos y cada grupo escribía 5 palabras,
 Se hizo una actividad “La Reja”  donde se dividió el grupo en 3 partes, el profesor asigno una lectura sobre temas de gestión de memoria a cada grupo en 15 minutos debíamos extraer lo que nos parecía importante, cambiarnos de grupo y explicarlo a otros compañeros. Una persona de cada grupo pasaba a explicar sobre un tema en especifico, podía ser: Sin abstracción de memoria, Espacios de dirección o Memoria virtual. 
 
 # Sistema Operativo: 
+![](https://github.com/HazelMartinez/Portafolio-/blob/master/os.jpg)
 
 Es software. Un software se situá encima del hardware. 
 
